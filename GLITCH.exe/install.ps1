@@ -67,8 +67,10 @@ if ($Live -or $Startup) {
   Copy-Item -Path (Join-Path $PSScriptRoot 'engine') -Destination $dest -Recurse -Force
   $config = Join-Path $dest 'engine\glitch.config.json'; $mine = Join-Path $PSScriptRoot 'glitch.config.json'
   if (Test-Path -LiteralPath $mine) { Copy-Item -LiteralPath $mine -Destination $config -Force }
-  elseif (-not (Test-Path -LiteralPath $config)) {
-    $s = if ($Size) { $Size } else { 32 }
+  elseif (-not (Test-Path -LiteralPath $config) -or $PSBoundParameters.Keys -match '^(Preset|Size|Static)$') {
+    # Options given on the command line replace what the tray menu saved earlier.
+    $current = (Get-Item -LiteralPath $key).GetValue('CursorBaseSize')
+    $s = if ($Size) { $Size } elseif ($current) { [int]$current } else { 32 }
     "{ ""preset"": ""$Preset"", ""size"": $s, ""staticMode"": $($Static.ToString().ToLower()) }" | Set-Content -LiteralPath $config -Encoding ASCII
   }
   if ($Startup) { Set-ItemProperty -LiteralPath 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Run' -Name 'GLITCH.exe' -Value "`"$engine`"" }

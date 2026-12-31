@@ -27,4 +27,5 @@
   </g>
   <use id="outline" href="#s" fill="#F8F8F5"/>
   <g id="interior" clip-path="url(#core)"><path fill-rule="evenodd" d="M12 8L67 63L46 63L56 84L43 91L31 67L12 80Z" fill="#080A10" stroke="#F8F8F5" stroke-width="8" stroke-miterlimit="4"/></g>
+  <path id="dim" d="M104.25 82.69L109.93 71.89L118.11 80.07L107.31 85.75ZM109 89.83L120.66 86.22L120.66 97.78L109 94.17ZM107.31 98.25L118.11 103.93L109.93 112.11L104.25 101.31ZM100.17 103L103.78 114.66L92.22 114.66L95.83 103ZM91.75 101.31L86.07 112.11L77.89 103.93L88.69 98.25ZM87 94.17L75.34 97.78L75.34 86.22L87 89.83Z" fill="#5C606B"/>
 </svg>

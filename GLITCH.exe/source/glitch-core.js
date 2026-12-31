@@ -715,6 +715,8 @@
     out.push('  <g id="channels">\n    ' + bands('', {}) + '\n  </g>');
     out.push('  <use id="outline" href="#s" fill="' + COLOR.white + '"/>');
     out.push('  <g id="interior" clip-path="url(#core)"><path fill-rule="evenodd" d="' + d(ink) + '" fill="' + COLOR.ink + '" stroke="' + COLOR.white + '" stroke-width="' + 2 * w + '" stroke-miterlimit="4"/></g>');
+    var dim = m.parts.filter(function (q) { return q.dim; });
+    if (dim.length) out.push('  <path id="dim" d="' + dim.map(function (q) { return d(q.p); }).join('') + '" fill="' + COLOR.dim + '"/>');
     if (m.cuts.length) out.push('  <path id="detail" d="' + d(m.cuts) + '" fill="' + COLOR.white + '"/>');
     if (m.frags.length) out.push('  <g id="fragments">' + m.frags.map(function (q) { return '<rect x="' + Math.round(q[0] * m.s) + '" y="' + Math.round(q[1] * m.s) + '" width="' + Math.round(q[2] * m.s) + '" height="' + Math.round(q[3] * m.s) + '" fill="' + COLOR[q[4]] + '"/>'; }).join('') + '</g>');
     out.push('</svg>');
