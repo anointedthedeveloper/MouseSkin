@@ -50,6 +50,8 @@ In the Windows engine, Handwriting, Location and Person select keep their `.ani`
 - **If it is ever killed,** the last glitch frame could stay on screen. Run `GlitchLive.exe --restore` or sign in again.
 - Applications that draw their own cursor keep it. Trails are not drawn for those.
 
+**Single file:** `python3 tools/pack.py dist/GLITCH.exe` (needs mono-mcs and Pillow) builds one portable program with its frames inside. It unpacks them to `%LOCALAPPDATA%\GLITCH.exe portable`, changes no registry settings, and restores your cursors when you quit it from the tray. It is not code-signed.
+
 ### Screen access and privacy
 
 The display tear has to know what is behind the cursor. The engine does **not** capture the desktop continuously. On each left or right click it copies one rectangle around the pointer (360 x 138 px at default settings), shows it displaced for about 170 ms, and overwrites it at the next click. The copy stays in memory; nothing is saved, logged or sent, and the program has no network code. The rectangle can briefly contain whatever is on screen there. Protected video appears black.

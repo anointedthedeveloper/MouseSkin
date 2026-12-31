@@ -291,11 +291,37 @@ sealed class RawMouse : NativeWindow
     }
 }
 
+// The single-file build carries its frames as an embedded zip and unpacks them once per version.
+static class Payload
+{
+    public static string Root()
+    {
+        string here = AppDomain.CurrentDomain.BaseDirectory;
+        if (File.Exists(Path.Combine(here, "atlas", "atlas.json"))) return here;
+        using (Stream z = System.Reflection.Assembly.GetExecutingAssembly().GetManifestResourceStream("payload.zip"))
+        {
+            if (z == null) throw new FileNotFoundException("The atlas folder is missing next to GlitchLive.exe.");
+            string home = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "GLITCH.exe portable"), mark = Path.Combine(home, "unpacked.txt"), id = z.Length.ToString();
+            if (!File.Exists(mark) || File.ReadAllText(mark) != id)
+            {
+                using (System.IO.Compression.ZipArchive a = new System.IO.Compression.ZipArchive(z))
+                    foreach (System.IO.Compression.ZipArchiveEntry e in a.Entries)
+                    {
+                        string f = Path.Combine(home, e.FullName.Replace('/', Path.DirectorySeparatorChar)); Directory.CreateDirectory(Path.GetDirectoryName(f));
+                        using (Stream i = e.Open()) using (FileStream o = File.Create(f)) i.CopyTo(o);
+                    }
+                File.WriteAllText(mark, id);
+            }
+            return Path.Combine(home, "engine");
+        }
+    }
+}
+
 sealed class Engine : ApplicationContext
 {
     const double Step = 1000.0 / 30;
     static readonly Dictionary<string, int> Length = new Dictionary<string, int> { { "idle1", 4 }, { "idle2", 4 }, { "idle3", 4 }, { "down", int.MaxValue }, { "up", 3 }, { "right", 6 }, { "enter", 2 } };
-    readonly string root = AppDomain.CurrentDomain.BaseDirectory, config; readonly Settings o; readonly Random rnd = new Random(); readonly Stopwatch clock = Stopwatch.StartNew();
+    readonly string root = Payload.Root(), config; readonly Settings o; readonly Random rnd = new Random(); readonly Stopwatch clock = Stopwatch.StartNew();
     readonly Overlay overlay = new Overlay(); readonly RawMouse mouse; readonly NotifyIcon tray = new NotifyIcon();
     readonly System.Windows.Forms.Timer tick = new System.Windows.Forms.Timer(), idle = new System.Windows.Forms.Timer();
     readonly Dictionary<IntPtr, string> handles = new Dictionary<IntPtr, string>(); readonly Dictionary<string, int> applied = new Dictionary<string, int>();
