@@ -1,0 +1,5 @@
+node_modules/
+cursors/custom/
+engine/atlas/custom-*.png
+engine/*.exe
+glitch.config.json

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" data-hotspot="20,8">
+  <title>GLITCH.exe - arrow</title>
+  <style>.key{fill:#000;stroke:#000;stroke-width:4;stroke-miterlimit:4}</style>
+  <defs>
+    <path id="s" fill-rule="evenodd" d="M20 8L84 72L59 72L71 96L57 104L43 77L20 92Z"/>
+    <clipPath id="core"><path clip-rule="evenodd" d="M20 8L84 72L59 72L71 96L57 104L43 77L20 92Z"/></clipPath>
+    <clipPath id="b0"><rect x="-8" y="36" width="144" height="14"/></clipPath>
+    <clipPath id="b0k"><rect x="-8" y="34" width="144" height="18"/></clipPath>
+    <clipPath id="b1"><rect x="-8" y="66" width="144" height="12"/></clipPath>
+    <clipPath id="b1k"><rect x="-8" y="64" width="144" height="16"/></clipPath>
+    <clipPath id="b2"><rect x="-8" y="24" width="144" height="14"/></clipPath>
+    <clipPath id="b2k"><rect x="-8" y="22" width="144" height="18"/></clipPath>
+    <clipPath id="b3"><rect x="-8" y="53" width="144" height="12"/></clipPath>
+    <clipPath id="b3k"><rect x="-8" y="51" width="144" height="16"/></clipPath>
+    <clipPath id="b4"><rect x="-8" y="72" width="144" height="8"/></clipPath>
+    <clipPath id="b4k"><rect x="-8" y="70" width="144" height="12"/></clipPath>
+    <clipPath id="b5"><rect x="-8" y="81" width="144" height="23"/></clipPath>
+    <clipPath id="b5k"><rect x="-8" y="79" width="144" height="27"/></clipPath>
+    <clipPath id="b6"><rect x="-8" y="80" width="144" height="4"/></clipPath>
+    <clipPath id="b6k"><rect x="-8" y="78" width="144" height="8"/></clipPath>
+    <clipPath id="b7"><rect x="-8" y="97" width="144" height="6"/></clipPath>
+    <clipPath id="b7k"><rect x="-8" y="95" width="144" height="10"/></clipPath>
+  </defs>
+  <g id="keyline"><use href="#s" class="key"/>
+    <g clip-path="url(#b0k)"><use href="#s" x="-3" class="key"/></g>
+    <g clip-path="url(#b1k)"><use href="#s" x="-3" class="key"/></g>
+    <g clip-path="url(#b2k)"><use href="#s" x="3" class="key"/></g>
+    <g clip-path="url(#b3k)"><use href="#s" x="3" class="key"/></g>
+    <g clip-path="url(#b4k)"><use href="#s" x="3" class="key"/></g>
+    <g clip-path="url(#b5k)"><use href="#s" x="3" class="key"/></g>
+    <g clip-path="url(#b6k)"><use href="#s" x="-3" class="key"/></g>
+    <g clip-path="url(#b7k)"><use href="#s" x="-3" class="key"/></g>
+  </g>
+  <g id="channels">
+    <g clip-path="url(#b0)"><use href="#s" x="-3" fill="#00F0FF"/></g>
+    <g clip-path="url(#b1)"><use href="#s" x="-3" fill="#00F0FF"/></g>
+    <g clip-path="url(#b2)"><use href="#s" x="3" fill="#FF2457"/></g>
+    <g clip-path="url(#b3)"><use href="#s" x="3" fill="#FF2457"/></g>
+    <g clip-path="url(#b4)"><use href="#s" x="3" fill="#FF2457"/></g>
+    <g clip-path="url(#b5)"><use href="#s" x="3" fill="#FF2457"/></g>
+    <g clip-path="url(#b6)"><use href="#s" x="-3" fill="#00F0FF"/></g>
+    <g clip-path="url(#b7)"><use href="#s" x="-3" fill="#00F0FF"/></g>
+  </g>
+  <use id="outline" href="#s" fill="#F8F8F5"/>
+  <g id="interior" clip-path="url(#core)"><path fill-rule="evenodd" d="M20 8L84 72L59 72L71 96L57 104L43 77L20 92Z" fill="#080A10" stroke="#F8F8F5" stroke-width="8" stroke-miterlimit="4"/></g>
+  <g id="fragments"><rect x="8" y="80" width="7" height="3" fill="#00F0FF"/><rect x="14" y="86" width="5" height="3" fill="#00F0FF"/><rect x="82" y="79" width="7" height="3" fill="#FF2457"/><rect x="76" y="85" width="5" height="3" fill="#FF2457"/></g>
+</svg>

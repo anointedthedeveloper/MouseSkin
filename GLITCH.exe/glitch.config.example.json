@@ -1,0 +1,14 @@
+{
+  "preset": "corrupted",
+  "size": 48,
+  "intensity": 1,
+  "rgb": 1,
+  "frequency": 1,
+  "trails": true,
+  "clicks": true,
+  "distortion": true,
+  "distortionRadius": 90,
+  "reducedMotion": false,
+  "staticMode": false,
+  "visibleInRecordings": false
+}

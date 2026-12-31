@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" data-hotspot="64,64">
+  <title>GLITCH.exe - grab</title>
+  <style>.key{fill:#000;stroke:#000;stroke-width:4;stroke-miterlimit:4}</style>
+  <defs>
+    <path id="s" fill-rule="evenodd" d="M34 34L34.27 31.93L35.07 30L36.34 28.34L38 27.07L39.93 26.27L42 26L44.07 26.27L46 27.07L47.66 28.34L48.93 30L49.73 31.93L50 34L50 24L50.27 21.93L51.07 20L52.34 18.34L54 17.07L55.93 16.27L58 16L60.07 16.27L62 17.07L63.66 18.34L64.93 20L65.73 21.93L66 24L66 28L66.27 25.93L67.07 24L68.34 22.34L70 21.07L71.93 20.27L74 20L76.07 20.27L78 21.07L79.66 22.34L80.93 24L81.73 25.93L82 28L82 40L82.27 37.93L83.07 36L84.34 34.34L86 33.07L87.93 32.27L90 32L92.07 32.27L94 33.07L95.66 34.34L96.93 36L97.73 37.93L98 40L98 82L92 102L91.84 104.34L91.38 106.38L90.59 108.09L89.5 109.5L88.09 110.59L86.38 111.38L84.34 111.84L82 112L50 112L47.66 111.84L45.63 111.38L43.91 110.59L42.5 109.5L41.41 108.09L40.63 106.38L40.16 104.34L40 102L14 72L12.75 69.13L12 66.5L11.75 64.13L12 62L12.75 60.13L14 58.5L15.75 57.13L18 56L26 58L34 70Z"/>
+    <clipPath id="core"><path clip-rule="evenodd" d="M34 34L34.27 31.93L35.07 30L36.34 28.34L38 27.07L39.93 26.27L42 26L44.07 26.27L46 27.07L47.66 28.34L48.93 30L49.73 31.93L50 34L50 24L50.27 21.93L51.07 20L52.34 18.34L54 17.07L55.93 16.27L58 16L60.07 16.27L62 17.07L63.66 18.34L64.93 20L65.73 21.93L66 24L66 28L66.27 25.93L67.07 24L68.34 22.34L70 21.07L71.93 20.27L74 20L76.07 20.27L78 21.07L79.66 22.34L80.93 24L81.73 25.93L82 28L82 40L82.27 37.93L83.07 36L84.34 34.34L86 33.07L87.93 32.27L90 32L92.07 32.27L94 33.07L95.66 34.34L96.93 36L97.73 37.93L98 40L98 82L92 102L91.84 104.34L91.38 106.38L90.59 108.09L89.5 109.5L88.09 110.59L86.38 111.38L84.34 111.84L82 112L50 112L47.66 111.84L45.63 111.38L43.91 110.59L42.5 109.5L41.41 108.09L40.63 106.38L40.16 104.34L40 102L14 72L12.75 69.13L12 66.5L11.75 64.13L12 62L12.75 60.13L14 58.5L15.75 57.13L18 56L26 58L34 70Z"/></clipPath>
+    <clipPath id="b0"><rect x="-8" y="30" width="144" height="12"/></clipPath>
+    <clipPath id="b0k"><rect x="-8" y="28" width="144" height="16"/></clipPath>
+    <clipPath id="b1"><rect x="-8" y="38" width="144" height="12"/></clipPath>
+    <clipPath id="b1k"><rect x="-8" y="36" width="144" height="16"/></clipPath>
+    <clipPath id="b2"><rect x="-8" y="66" width="144" height="10"/></clipPath>
+    <clipPath id="b2k"><rect x="-8" y="64" width="144" height="14"/></clipPath>
+    <clipPath id="b3"><rect x="-8" y="70" width="144" height="14"/></clipPath>
+    <clipPath id="b3k"><rect x="-8" y="68" width="144" height="18"/></clipPath>
+    <clipPath id="b4"><rect x="-8" y="94" width="144" height="12"/></clipPath>
+    <clipPath id="b4k"><rect x="-8" y="92" width="144" height="16"/></clipPath>
+    <clipPath id="b5"><rect x="-8" y="92" width="144" height="12"/></clipPath>
+    <clipPath id="b5k"><rect x="-8" y="90" width="144" height="16"/></clipPath>
+  </defs>
+  <g id="keyline"><use href="#s" class="key"/>
+    <g clip-path="url(#b0k)"><use href="#s" x="-3" class="key"/></g>
+    <g clip-path="url(#b1k)"><use href="#s" x="3" class="key"/></g>
+    <g clip-path="url(#b2k)"><use href="#s" x="-3" class="key"/></g>
+    <g clip-path="url(#b3k)"><use href="#s" x="3" class="key"/></g>
+    <g clip-path="url(#b4k)"><use href="#s" x="-3" class="key"/></g>
+    <g clip-path="url(#b5k)"><use href="#s" x="3" class="key"/></g>
+  </g>
+  <g id="channels">
+    <g clip-path="url(#b0)"><use href="#s" x="-3" fill="#00F0FF"/></g>
+    <g clip-path="url(#b1)"><use href="#s" x="3" fill="#FF2457"/></g>
+    <g clip-path="url(#b2)"><use href="#s" x="-3" fill="#00F0FF"/></g>
+    <g clip-path="url(#b3)"><use href="#s" x="3" fill="#FF2457"/></g>
+    <g clip-path="url(#b4)"><use href="#s" x="-3" fill="#00F0FF"/></g>
+    <g clip-path="url(#b5)"><use href="#s" x="3" fill="#FF2457"/></g>
+  </g>
+  <use id="outline" href="#s" fill="#F8F8F5"/>
+  <g id="interior" clip-path="url(#core)"><path fill-rule="evenodd" d="M34 34L34.27 31.93L35.07 30L36.34 28.34L38 27.07L39.93 26.27L42 26L44.07 26.27L46 27.07L47.66 28.34L48.93 30L49.73 31.93L50 34L50 24L50.27 21.93L51.07 20L52.34 18.34L54 17.07L55.93 16.27L58 16L60.07 16.27L62 17.07L63.66 18.34L64.93 20L65.73 21.93L66 24L66 28L66.27 25.93L67.07 24L68.34 22.34L70 21.07L71.93 20.27L74 20L76.07 20.27L78 21.07L79.66 22.34L80.93 24L81.73 25.93L82 28L82 40L82.27 37.93L83.07 36L84.34 34.34L86 33.07L87.93 32.27L90 32L92.07 32.27L94 33.07L95.66 34.34L96.93 36L97.73 37.93L98 40L98 82L92 102L91.84 104.34L91.38 106.38L90.59 108.09L89.5 109.5L88.09 110.59L86.38 111.38L84.34 111.84L82 112L50 112L47.66 111.84L45.63 111.38L43.91 110.59L42.5 109.5L41.41 108.09L40.63 106.38L40.16 104.34L40 102L14 72L12.75 69.13L12 66.5L11.75 64.13L12 62L12.75 60.13L14 58.5L15.75 57.13L18 56L26 58L34 70Z" fill="#080A10" stroke="#F8F8F5" stroke-width="8" stroke-miterlimit="4"/></g>
+  <path id="detail" d="M46 22L50 22L50 58L46 58ZM62 26L66 26L66 58L62 58ZM78 38L82 38L82 58L78 58ZM34 52L38 52L38 74L34 74Z" fill="#F8F8F5"/>
+  <g id="fragments"><rect x="18" y="94" width="6" height="3" fill="#00F0FF"/><rect x="100" y="92" width="7" height="3" fill="#FF2457"/></g>
+</svg>

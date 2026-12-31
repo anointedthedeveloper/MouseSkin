@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GLITCH.exe cursor bench</title>
+<meta name="claude:search" content="Interactive test bench for the GLITCH.exe animated cursor collection. Move, click, drag and hover to try 19 corrupted-signal cursors on white, black, photographic and application backgrounds, tune intensity and size, check hotspots and step through every animation frame. Black and off-white with cyan and red channel fringes; also a cursor theme preview or skin demo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="preview.css">
+</head>
+<body>
+<header>
+  <h1>GLITCH.exe</h1>
+  <nav id="scenes" aria-label="Background"></nav>
+</header>
+
+<main>
+  <section id="bench">
+    <div id="stage"><canvas id="scene"></canvas><p id="hint"></p></div>
+    <form id="panel" autocomplete="off">
+      <fieldset class="seg"><legend>Preset</legend><div id="presets"></div></fieldset>
+      <fieldset class="seg"><legend>Size</legend><div id="sizes"></div></fieldset>
+      <div id="sliders"></div>
+      <div id="toggles"></div>
+      <button type="button" id="copy">Copy settings</button>
+      <p id="copied" role="status">Save as glitch.config.json for the Windows engine or the builder.</p>
+    </form>
+  </section>
+
+  <section id="states" class="band">
+    <h2>19 matching cursors</h2>
+    <p>Pick one to hold it on the stage. Auto follows what is under the pointer.</p>
+    <div id="shapes"></div>
+  </section>
+
+  <section id="frames" class="band">
+    <h2>Every frame, with the click pixel marked</h2>
+    <div class="row"><label for="anim">Animation</label><select id="anim"></select>
+      <label for="fsize">Rendered at</label><select id="fsize"></select>
+      <span id="tip"></span></div>
+    <div id="strip" class="scroll"></div>
+  </section>
+
+  <section id="actual" class="band">
+    <h2>Actual size</h2>
+    <div id="matrix" class="scroll"></div>
+  </section>
+
+  <section id="support" class="band">
+    <h2>What runs where</h2>
+    <table class="stack">
+      <thead><tr><th>Effect</th><th>Native .cur / .ani</th><th>Live engine and this page</th></tr></thead>
+      <tbody id="support-rows"></tbody>
+    </table>
+  </section>
+</main>
+<script src="../source/glitch-core.js"></script>
+<script src="../source/glitch-web.js"></script>
+<script src="scenes.js"></script>
+<script src="preview.js"></script>
+</body>
+</html>

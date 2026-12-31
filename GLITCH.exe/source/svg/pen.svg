@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" data-hotspot="18,109">
+  <title>GLITCH.exe - pen</title>
+  <style>.key{fill:#000;stroke:#000;stroke-width:4;stroke-miterlimit:4}</style>
+  <defs>
+    <path id="s" fill-rule="evenodd" d="M18 110L29.31 78.89L92.95 15.25L112.75 35.05L49.11 98.69Z"/>
+    <clipPath id="core"><path clip-rule="evenodd" d="M18 110L29.31 78.89L92.95 15.25L112.75 35.05L49.11 98.69Z"/></clipPath>
+    <clipPath id="b0"><rect x="-8" y="24" width="144" height="14"/></clipPath>
+    <clipPath id="b0k"><rect x="-8" y="22" width="144" height="18"/></clipPath>
+    <clipPath id="b1"><rect x="-8" y="36" width="144" height="14"/></clipPath>
+    <clipPath id="b1k"><rect x="-8" y="34" width="144" height="18"/></clipPath>
+    <clipPath id="b2"><rect x="-8" y="54" width="144" height="12"/></clipPath>
+    <clipPath id="b2k"><rect x="-8" y="52" width="144" height="16"/></clipPath>
+    <clipPath id="b3"><rect x="-8" y="64" width="144" height="12"/></clipPath>
+    <clipPath id="b3k"><rect x="-8" y="62" width="144" height="16"/></clipPath>
+  </defs>
+  <g id="keyline"><use href="#s" class="key"/>
+    <g clip-path="url(#b0k)"><use href="#s" x="-3" class="key"/></g>
+    <g clip-path="url(#b1k)"><use href="#s" x="3" class="key"/></g>
+    <g clip-path="url(#b2k)"><use href="#s" x="-3" class="key"/></g>
+    <g clip-path="url(#b3k)"><use href="#s" x="3" class="key"/></g>
+  </g>
+  <g id="channels">
+    <g clip-path="url(#b0)"><use href="#s" x="-3" fill="#00F0FF"/></g>
+    <g clip-path="url(#b1)"><use href="#s" x="3" fill="#FF2457"/></g>
+    <g clip-path="url(#b2)"><use href="#s" x="-3" fill="#00F0FF"/></g>
+    <g clip-path="url(#b3)"><use href="#s" x="3" fill="#FF2457"/></g>
+  </g>
+  <use id="outline" href="#s" fill="#F8F8F5"/>
+  <g id="interior" clip-path="url(#core)"><path fill-rule="evenodd" d="M18 110L29.31 78.89L92.95 15.25L112.75 35.05L49.11 98.69Z" fill="#080A10" stroke="#F8F8F5" stroke-width="8" stroke-miterlimit="4"/></g>
+  <path id="detail" d="M29.31 78.89L32.14 76.06L51.94 95.86L49.11 98.69ZM77.4 30.8L80.23 27.98L100.02 47.77L97.2 50.6Z" fill="#F8F8F5"/>
+  <g id="fragments"><rect x="48" y="38" width="6" height="3" fill="#00F0FF"/><rect x="106" y="58" width="7" height="3" fill="#FF2457"/></g>
+</svg>

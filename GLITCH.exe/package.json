@@ -1,0 +1,11 @@
+{
+  "name": "glitch-exe-cursor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GLITCH.exe animated cursor collection: asset builder and tests",
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "node tools/test.js"
+  },
+  "dependencies": { "@napi-rs/canvas": "1.2.1" }
+}

@@ -1,0 +1,24 @@
+{
+  "comment": "reg = value name under HKCU\\Control Panel\\Cursors, in Windows scheme order; ocr = SetSystemCursor id used by the live engine",
+  "roles": [
+    { "file": "01-normal-select", "title": "Normal Select", "shape": "arrow", "reg": "Arrow", "ocr": 32512 },
+    { "file": "02-help-select", "title": "Help Select", "shape": "help", "reg": "Help", "ocr": 32651 },
+    { "file": "03-working-in-background", "title": "Working in Background", "shape": "work", "reg": "AppStarting", "ocr": 32650 },
+    { "file": "04-busy", "title": "Busy", "shape": "busy", "reg": "Wait", "ocr": 32514 },
+    { "file": "05-precision-select", "title": "Precision Select", "shape": "cross", "reg": "Crosshair", "ocr": 32515 },
+    { "file": "06-text-select", "title": "Text Select", "shape": "ibeam", "reg": "IBeam", "ocr": 32513 },
+    { "file": "07-handwriting", "title": "Handwriting", "shape": "pen", "reg": "NWPen" },
+    { "file": "08-unavailable", "title": "Unavailable", "shape": "no", "reg": "No", "ocr": 32648 },
+    { "file": "09-vertical-resize", "title": "Vertical Resize", "shape": "ns", "reg": "SizeNS", "ocr": 32645 },
+    { "file": "10-horizontal-resize", "title": "Horizontal Resize", "shape": "ew", "reg": "SizeWE", "ocr": 32644 },
+    { "file": "11-diagonal-resize-1", "title": "Diagonal Resize 1", "shape": "nwse", "reg": "SizeNWSE", "ocr": 32642 },
+    { "file": "12-diagonal-resize-2", "title": "Diagonal Resize 2", "shape": "nesw", "reg": "SizeNESW", "ocr": 32643 },
+    { "file": "13-move", "title": "Move", "shape": "move", "reg": "SizeAll", "ocr": 32646 },
+    { "file": "14-alternate-select", "title": "Alternate Select", "shape": "up", "reg": "UpArrow", "ocr": 32516 },
+    { "file": "15-link-select", "title": "Link Select", "shape": "hand", "reg": "Hand", "ocr": 32649 },
+    { "file": "16-location-select", "title": "Location Select", "shape": "pin", "reg": "Pin" },
+    { "file": "17-person-select", "title": "Person Select", "shape": "person", "reg": "Person" },
+    { "file": "18-grab", "title": "Grab", "shape": "grab" },
+    { "file": "19-grabbing", "title": "Grabbing", "shape": "grabbing" }
+  ]
+}
