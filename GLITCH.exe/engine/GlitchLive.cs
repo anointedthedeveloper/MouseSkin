@@ -522,12 +522,14 @@ sealed class Engine : ApplicationContext
         Item(m, "Static mode", o.staticMode, delegate { o.staticMode = !o.staticMode; });
         m.Items.Add(new ToolStripSeparator());
         ToolStripMenuItem pause = new ToolStripMenuItem(enabled ? "Pause" : "Resume"); pause.Click += delegate { enabled = !enabled; if (enabled) Reload(); else { tick.Stop(); overlay.Drop(); Native.RestoreCursors(); } Schedule(); }; m.Items.Add(pause);
-        ToolStripMenuItem quit = new ToolStripMenuItem("Quit and restore cursors"); quit.Click += delegate { Close(); }; m.Items.Add(quit);
+        ToolStripMenuItem quit = new ToolStripMenuItem(Scheme.Installed(root) ? "Exit effects (cursors stay)" : "Quit and restore cursors"); quit.Click += delegate { Close(); }; m.Items.Add(quit);
     }
     void Item(ContextMenuStrip m, string text, bool on, Action act)
     {
         ToolStripMenuItem i = new ToolStripMenuItem(text); i.Checked = on;
-        i.Click += delegate { act(); try { o.Save(config); } catch (Exception e) { if (!(e is IOException || e is UnauthorizedAccessException)) throw; } trail.Clear(); tearStart = -1; Reload(); Schedule(); };
+        i.Click += delegate { act(); try { o.Save(config); } catch (Exception e) { if (!(e is IOException || e is UnauthorizedAccessException)) throw; } trail.Clear(); tearStart = -1;
+            if (Scheme.Installed(root)) Scheme.Apply(o.preset, o.staticMode, o.size);      // the choice also holds after this program exits
+            Reload(); Schedule(); };
         m.Items.Add(i);
     }
     public void Close()

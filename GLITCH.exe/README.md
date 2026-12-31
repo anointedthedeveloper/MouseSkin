@@ -6,7 +6,11 @@ An animated Windows cursor collection: a corrupted pointer with cyan and red cha
 
 ## Install
 
-Needs Windows 10 or 11. No administrator rights and no downloads.
+**Easiest:** unzip `dist/GLITCH-Setup.zip` and run `GLITCH-Setup.exe`. The cursors become your Windows cursor scheme, so they stay after you exit the effects program or restart. The effects start at sign-in and can be reopened from the Start menu. Remove everything in Settings > Apps. The file is not code-signed, so Windows may show a warning.
+
+`dist/GLITCH.zip` is the portable version: nothing is installed, and your cursors return when you quit it.
+
+From this folder instead (Windows 10 or 11, no administrator rights, no downloads):
 
 | Do this | Get this |
 |---|---|
@@ -50,7 +54,7 @@ In the Windows engine, Handwriting, Location and Person select keep their `.ani`
 - **If it is ever killed,** the last glitch frame could stay on screen. Run `GlitchLive.exe --restore` or sign in again.
 - Applications that draw their own cursor keep it. Trails are not drawn for those.
 
-**Single file:** `python3 tools/pack.py dist/GLITCH.exe` (needs mono-mcs and Pillow) builds one portable program with its frames inside. It unpacks them to `%LOCALAPPDATA%\GLITCH.exe portable`, changes no registry settings, and restores your cursors when you quit it from the tray. It is not code-signed.
+**Building the programs:** `python3 tools/pack.py dist` (needs mono-mcs and Pillow) creates the installer and the portable version.
 
 ### Screen access and privacy
 
@@ -109,4 +113,4 @@ Shapes are drawn on a 128-unit grid and snapped to whole pixels at each size, so
 
 Checked: every cursor file loads through the Windows cursor API in Wine 9 with the right frame count and hotspot; the engine's click, right-click, tear, trail and drag behaviour runs in Wine; the preview runs in Chromium.
 
-Not yet checked on a physical Windows PC: the final look at mixed monitor scales, transparency of the trails (Wine had no compositor), system-wide cursor swapping (Wine does not implement it, so a stand-in was used), and the install scripts against a real registry (tested with a simulated one).
+Not yet checked on a physical Windows PC: the final look at mixed monitor scales, transparency of the trails (Wine had no compositor), system-wide cursor swapping (Wine does not implement it, so a stand-in was used), the Start menu shortcut, and `install.ps1` against a real registry (tested with a simulated one). `GLITCH-Setup.exe` was installed and removed against Wine's registry.
